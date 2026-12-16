@@ -1,0 +1,21 @@
+﻿validación,estado
+misma base procesada,PASS
+original no usado en entrenamiento,PASS
+fechas iguales,PASS
+reales iguales,PASS
+modelo igual,PASS
+hiperparámetros iguales,PASS
+semilla igual,PASS
+avanzadas solo con pipeline,PASS
+básicas registradas,PASS
+sin fuga,PASS
+rezagos pasado,PASS
+rolling desplazado,PASS
+llaves pareadas,PASS
+sin duplicados,PASS
+R2 no por ventana,PASS
+MAE RMSE por unidad,PASS
+pruebas por serie,PASS
+dirección correcta,PASS
+MAPE cobertura,PASS
+sin infinitos,PASS

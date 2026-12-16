@@ -1,0 +1,42 @@
+table Serie
+	lineageTag: 4b358ae1-a852-4da2-9492-528a4ddcc955
+
+	column Serie
+		dataType: string
+		lineageTag: 9ef99fdc-e891-4d13-9bf6-aa6f9fd795e5
+		summarizeBy: none
+		sourceColumn: Serie
+
+	column Mineral
+		dataType: string
+		lineageTag: bed710be-d600-44ae-bdb2-91572b5a1887
+		summarizeBy: none
+		sourceColumn: Mineral
+
+	column Geografia
+		dataType: string
+		lineageTag: f83f32e9-be84-42e5-aa6f-3023a43b0177
+		summarizeBy: none
+		sourceColumn: Geografia
+
+	column Unidad
+		dataType: string
+		lineageTag: 84bb0783-73e0-4e40-9cae-6e731ce08183
+		summarizeBy: none
+		sourceColumn: Unidad
+
+	column Nivel
+		dataType: string
+		lineageTag: b612d45b-dadb-45d2-b8ed-cd7941963680
+		summarizeBy: none
+		sourceColumn: Nivel
+
+	partition Serie = m
+		mode: import
+		source =
+				let
+				    Selected = Table.SelectColumns(Produccion, {"Serie", "Mineral", "Geografia", "Unidad", "Nivel"}),
+				    Distinct = Table.Distinct(Selected, {"Serie"})
+				in
+				    Distinct
+

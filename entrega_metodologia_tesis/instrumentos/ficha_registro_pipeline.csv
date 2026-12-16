@@ -1,0 +1,2 @@
+﻿ejecución,duración_segundos,registros_entrada,registros_salida,valores_faltantes_tratados,duplicados_detectados,duplicados_eliminados,errores_corregidos,registros_descartados,variables_transformadas,variables_temporales_creadas,modelos_entrenados,métricas_generadas,estado_ejecución,observaciones
+2026-07-10T16:54:51.917978+00:00,69.51406799999995,27692,27510,182,0,0,301,182,16,17,552,552,OK,Consultar logs

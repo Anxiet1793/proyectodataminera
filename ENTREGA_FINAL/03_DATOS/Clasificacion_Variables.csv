@@ -1,0 +1,24 @@
+﻿column_name,role,description
+record_id,technical_key,Llave tecnica por periodo y serie.
+source_dataset,technical,Archivo fuente canonico utilizado.
+period_raw,temporal_raw,Token temporal original en formato Abr24.
+period_date,temporal,Fecha normalizada al primer dia de mes.
+period_yyyymm,temporal,Representacion YYYY-MM para ordenamiento.
+year,temporal,Anio calendario.
+month,temporal,Mes numerico 1..12.
+month_name_es,temporal,Nombre de mes en espanol.
+quarter,temporal,Trimestre calendario 1..4.
+semester,temporal,Semestre calendario 1..2.
+series_code,dimension_identifier,Codigo oficial de serie estadistica.
+series_description,dimension_descriptor,Descripcion oficial de la serie.
+mineral,dimension,Producto mineral.
+departamento,dimension,Ambito geografico departamental o Total.
+unidad,dimension,"Unidad de medida original, no convertida en Fase 4."
+is_total_departamento,flag,Marca registros con departamento igual a Total.
+area_geografica,dimension,Clasificacion Nacional o Departamental.
+metric_level,dimension,Detalle departamental o total oficial.
+value,metric,Valor numerico de produccion.
+value_rounded_6,metric,Valor redondeado a 6 decimales para consistencia tecnica.
+is_missing,flag,Marca de faltante semantico heredada de limpieza.
+is_invalid_numeric,flag,Marca de conversion numerica invalida heredada de limpieza.
+value_raw,technical_raw,Valor textual original antes de parseo numerico.

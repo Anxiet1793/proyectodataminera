@@ -1,0 +1,3 @@
+2026-07-10 12:47:25,447 | INFO | Base común: C:\Users\Administrador\Desktop\proyectodataminera\Modelo-de-Prediccion-Minera-en-el-Peru\data\interim\mineria_mensual_long_clean_base.csv, filas=27510
+2026-07-10 12:47:26,256 | INFO | Backtesting V3: 12 ventanas, características intencionalmente diferentes
+2026-07-10 12:51:15,904 | INFO | V3 finalizada en 230.5s

@@ -1,0 +1,9 @@
+{
+  "dataset_original": "../data/raw/DatosProduccionMinera2001-2025.xlsx",
+  "dataset_procesado_base": "../data/interim/mineria_mensual_long_clean_base.csv",
+  "experimento": {"horizonte": 3, "ventanas_backtesting": 12, "minimo_entrenamiento": 60, "semilla": 42, "modelo_principal": "RandomForestRegressor", "hiperparametros": {"n_estimators": 30, "max_depth": 8, "min_samples_leaf": 2, "n_jobs": -1, "random_state": 42}, "modelo_ingenuo_activo": true},
+  "metricas": {"umbral_cercano_cero_mape": 0.000001, "minimo_observaciones_r2": 10, "metrica_primaria": "sMAPE"},
+  "estadistica": {"alpha": 0.05, "ajuste_multiple": "Holm"},
+  "variables_sin_pipeline": ["year", "month", "quarter", "indice_temporal", "tendencia", "mineral_codigo", "departamento_codigo", "unidad_codigo"],
+  "variables_con_pipeline": ["year", "month", "quarter", "semester", "indice_temporal", "tendencia", "mes_sin", "mes_cos", "rezago_1", "rezago_3", "rezago_6", "rezago_12", "promedio_movil_3", "promedio_movil_6", "promedio_movil_12", "desviacion_movil_3", "variacion_mensual", "variacion_interanual", "mineral_codigo", "departamento_codigo", "unidad_codigo"]
+}

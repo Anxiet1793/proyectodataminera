@@ -1,0 +1,5 @@
+expression DataDirectory = "C:/Users/Administrador/Desktop/proyectodataminera/ENTREGA_FINAL" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b01f5137-e924-4c80-9dd9-f49431a7deec
+
+	annotation PBI_ResultType = Text
+

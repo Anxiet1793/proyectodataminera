@@ -1,0 +1,26 @@
+﻿indicador,valor
+archivo,DatosProduccionMinera2001-2025.xlsx
+ruta,C:\Users\Administrador\Desktop\proyectodataminera\Modelo-de-Prediccion-Minera-en-el-Peru\data\raw\DatosProduccionMinera2001-2025.xlsx
+formato,.xlsx
+tamano_bytes,277317
+sha256,faf1ad13af44aa8e11eb4c2e9979d863f946cc0ca5dd5b955592a627e8ae1a99
+hoja_mensuales_filas_matriz,303
+hoja_mensuales_columnas_matriz,93
+registros_formato_largo,27692
+fecha_minima,2001-01-01 00:00:00
+fecha_maxima,2026-01-01 00:00:00
+cantidad_periodos,301
+cantidad_anios,26
+cantidad_meses_calendario,12
+cantidad_minerales,9
+cantidad_departamentos,20
+filas_duplicadas_completas,0
+duplicados_llave_logica,0
+fechas_invalidas,0
+producciones_no_numericas_o_faltantes,182
+valores_negativos,0
+valores_cero,3629
+atipicos_iqr_global,4759
+series_con_meses_faltantes,0
+series_con_menos_24_registros,0
+frecuencia_temporal,mensual (inicio de mes)

@@ -1,0 +1,6 @@
+{
+  "periodo_o_fecha": "period_date", "anio": "year", "mes": "month",
+  "produccion": "value", "mineral": "mineral", "departamento": "departamento",
+  "unidad_medida": "unidad", "codigo_serie": "series_code",
+  "nota": "El Excel original es matricial; estas columnas aparecen después de su conversión reproducible a formato largo."
+}

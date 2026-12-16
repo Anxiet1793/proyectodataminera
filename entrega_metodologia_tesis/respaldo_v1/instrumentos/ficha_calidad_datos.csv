@@ -1,0 +1,21 @@
+﻿indicador,dimensión,valor_antes,valor_después,diferencia_absoluta,diferencia_porcentual,interpretación,regla_utilizada,evidencia
+total_registros,General,27692.0,27510.0,-182.0,-0.6572295247724975,revisar según indicador,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+registros_completos_pct,Completitud,99.34277047522751,100.0,0.6572295247724895,0.6615776081424856,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+valores_faltantes,Completitud,182.0,0.0,-182.0,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+valores_faltantes_pct,General,0.13144590495449948,0.0,-0.13144590495449948,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+duplicados_llave,Unicidad,0.0,0.0,0.0,,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+duplicados_pct,General,0.0,0.0,0.0,,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+errores_formato,Validez,182.0,0.0,-182.0,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+fechas_invalidas,Validez,0.0,0.0,0.0,,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+producciones_invalidas,Validez,182.0,0.0,-182.0,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+valores_negativos,Validez,0.0,0.0,0.0,,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+categorias_inconsistentes,Estandarización,301.0,0.0,-301.0,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+unidades_inconsistentes,Consistencia,0.0,0.0,0.0,,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+registros_validos,General,27510.0,27510.0,0.0,0.0,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+registros_validos_pct,Validez,99.34277047522751,100.0,0.6572295247724895,0.6615776081424856,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+clasificacion_mineral_pct,Estructuración analítica,100.0,100.0,0.0,0.0,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+clasificacion_departamento_pct,Estructuración analítica,100.0,100.0,0.0,0.0,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+clasificacion_unidad_pct,Estructuración analítica,100.0,100.0,0.0,0.0,sin cambio,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+series_completas,Consistencia,92.0,89.0,-3.0,-3.260869565217391,revisar según indicador,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+series_periodos_faltantes,Consistencia,0.0,3.0,3.0,,revisar según indicador,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv
+tasa_general_error_pct,Validez,0.6572295247724975,0.0,-0.6572295247724975,-100.0,mejora,Reglas documentadas en config/config.yaml,calidad_antes.csv; calidad_despues.csv

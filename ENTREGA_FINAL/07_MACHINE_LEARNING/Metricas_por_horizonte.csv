@@ -1,0 +1,10 @@
+modelo,horizonte,n,smape_pct
+Ingenuo estacional,1,207,13.024563913490065
+Ingenuo estacional,2,207,12.574605375740164
+Ingenuo estacional,3,207,11.192181534829208
+Ingenuo último,1,207,9.840249535518568
+Ingenuo último,2,207,10.09688619228663
+Ingenuo último,3,207,11.064359653382601
+Random Forest directo,1,207,10.431575877087283
+Random Forest directo,2,207,13.883793549071441
+Random Forest directo,3,207,20.126322551763224

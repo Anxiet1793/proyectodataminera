@@ -1,0 +1,21 @@
+﻿indicador,tipo_efecto,tamaño_efecto
+RandomForestRegressor:sMAPE,no aplica,0.0
+RandomForestRegressor:WAPE,no aplica,0.0
+RandomForestRegressor:MASE,no aplica,0.0
+RandomForestRegressor:R2,no aplica,0.0
+RandomForestRegressor:MAE:grs.f,no aplica,0.0
+RandomForestRegressor:RMSE:grs.f,no aplica,0.0
+RandomForestRegressor:MAE:kg.f,no aplica,0.0
+RandomForestRegressor:RMSE:kg.f,no aplica,0.0
+RandomForestRegressor:MAE:tm.f,no aplica,0.0
+RandomForestRegressor:RMSE:tm.f,no aplica,0.0
+naive_ultimo:sMAPE,no aplica,0.0
+naive_ultimo:WAPE,no aplica,0.0
+naive_ultimo:MASE,no aplica,0.0
+naive_ultimo:R2,no aplica,0.0
+naive_ultimo:MAE:grs.f,no aplica,0.0
+naive_ultimo:RMSE:grs.f,no aplica,0.0
+naive_ultimo:MAE:kg.f,no aplica,0.0
+naive_ultimo:RMSE:kg.f,no aplica,0.0
+naive_ultimo:MAE:tm.f,no aplica,0.0
+naive_ultimo:RMSE:tm.f,no aplica,0.0

@@ -1,0 +1,5 @@
+﻿validación,valor,estado
+llaves duplicadas sin,0,PASS
+llaves duplicadas con,0,PASS
+llaves/valores no coincidentes,0,PASS
+observaciones por condición idénticas,6624=6624,PASS

@@ -1,0 +1,19 @@
+{
+  "indicador_cobre": {
+    "serie": "RD12951DM",
+    "mineral": "Cobre",
+    "unidad": "tm.f",
+    "periodo": "2026-01",
+    "actual": 226255.888694,
+    "mes_previo": 256646.827021,
+    "mismo_mes_anterior": 219649.528369,
+    "var_mensual_pct": -11.841540641573289,
+    "var_interanual_pct": 3.0076824539780667
+  },
+  "cobre_departamentos_ultimo_mes": 16,
+  "cobre_suma_detalle_ultimo_mes": 226255.888694,
+  "atipicos_iqr_exploratorios": 684,
+  "brechas_absolutas_mas_5_pct": 196,
+  "comparaciones_con_brecha_pct": 2507,
+  "autocorrelacion_cobre_lag12": 0.9435687474684187
+}

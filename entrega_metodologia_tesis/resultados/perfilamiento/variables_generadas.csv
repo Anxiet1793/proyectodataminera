@@ -1,0 +1,18 @@
+﻿variable,fórmula,propósito,usa_datos_futuros
+indice_temporal,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+tendencia,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+mes_sin,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+mes_cos,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+mineral_codigo,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+departamento_codigo,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+unidad_codigo,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+rezago_1,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+rezago_3,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+rezago_6,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+rezago_12,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+promedio_movil_3,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+promedio_movil_6,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+promedio_movil_12,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+desviacion_movil_3,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+variacion_mensual,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no
+variacion_interanual,ver ingenieria_caracteristicas.py,predictor histórico/calendario,no

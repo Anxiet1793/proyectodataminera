@@ -1,0 +1,24 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Produccion","Pronostico","Evaluacion","Serie","Periodo","DataDirectory"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Produccion
+ref table Pronostico
+ref table Evaluacion
+ref table Serie
+ref table Periodo
+ref table DateTableTemplate_fa7880a4-6d00-4811-8058-d1cfb56a9912
+ref table LocalDateTable_3dabbc7f-aff0-4dc1-93b5-ba0cf4ccb0fb
+

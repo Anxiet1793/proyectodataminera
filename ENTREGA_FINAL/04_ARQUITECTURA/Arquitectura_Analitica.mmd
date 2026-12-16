@@ -1,0 +1,13 @@
+flowchart LR
+    F["MINEM · fuente primaria"] --> B["BCRPData · difusión de series"]
+    B --> O["Excel local · Mensuales y Metadatos"]
+    O --> E["ETL Python · limpieza, validación y transformación"]
+    E --> W[("SQLite · estrella y vistas SQL")]
+    W --> C["produccion_mensual.csv · vista mensual"]
+    C --> BI["Inteligencia de negocios · tablero y KPI"]
+    W --> A["Analítica · registros reconciliados"]
+    A --> M["Selección temporal y pronóstico nacional a tres meses"]
+    M --> P["Predicciones y métricas verificables"]
+    P --> BI
+    BI --> U["Analistas sectoriales · seguimiento y decisiones"]
+    P --> U

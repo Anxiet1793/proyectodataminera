@@ -1,0 +1,104 @@
+table Evaluacion
+	isHidden
+	lineageTag: 1711fc5a-a3eb-49b2-97dd-cf8eb717bb71
+
+	column Origen
+		dataType: string
+		isHidden
+		lineageTag: 1bfc6145-1299-41fd-bd72-16cc119f1cc6
+		summarizeBy: none
+		sourceColumn: Origen
+
+	column Periodo
+		dataType: dateTime
+		isHidden
+		formatString: MMM yyyy
+		lineageTag: 390a0873-04c5-444e-90a6-3977f7b1fdde
+		summarizeBy: none
+		sourceColumn: Periodo
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Serie
+		dataType: string
+		isHidden
+		lineageTag: 37b77fb2-07c3-4663-aff4-92cf9d7f0a3f
+		summarizeBy: none
+		sourceColumn: Serie
+
+	column Mineral
+		dataType: string
+		isHidden
+		lineageTag: 62fc9ece-a68b-421a-b04a-93435d611455
+		summarizeBy: none
+		sourceColumn: Mineral
+
+	column Unidad
+		dataType: string
+		isHidden
+		lineageTag: 32d4602b-ab33-4a49-80b3-04bce92d877f
+		summarizeBy: none
+		sourceColumn: Unidad
+
+	column Horizonte
+		dataType: int64
+		isHidden
+		lineageTag: 0e7ee68f-7172-4d6b-b12c-faae57e4ef74
+		summarizeBy: none
+		sourceColumn: Horizonte
+
+	column Modelo
+		dataType: string
+		isHidden
+		lineageTag: 27e05119-97e0-4308-ab1c-77098ca46a51
+		summarizeBy: none
+		sourceColumn: Modelo
+
+	column Real
+		dataType: double
+		isHidden
+		lineageTag: 92c62b82-3730-4e45-9a41-555ede34d6b9
+		summarizeBy: none
+		sourceColumn: Real
+
+	column Prediccion
+		dataType: double
+		isHidden
+		lineageTag: 8d3762b4-1f69-4a03-bb7d-1e1f2b77a673
+		summarizeBy: none
+		sourceColumn: Prediccion
+
+	column Residuo
+		dataType: double
+		isHidden
+		lineageTag: 7e8f4b41-d28b-453c-acae-1bef34dadfdc
+		summarizeBy: none
+		sourceColumn: Residuo
+
+	column ultima_etiqueta_rf
+		dataType: string
+		lineageTag: 5e3e8136-82d5-4bed-93a3-71898fc8b75f
+		summarizeBy: none
+		sourceColumn: ultima_etiqueta_rf
+
+		annotation SummarizationSetBy = Automatic
+
+	column seleccionado
+		dataType: string
+		lineageTag: ac01827e-ddbf-45ac-b39f-451ff63202ce
+		summarizeBy: none
+		sourceColumn: seleccionado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Evaluacion = m
+		mode: import
+		source =
+				let
+				    Raw = Csv.Document(File.Contents(DataDirectory & "/07_MACHINE_LEARNING/Predicciones_Holdout.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Header = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Header, {{"origen", type text}, {"periodo", type date}, {"serie", type text}, {"mineral", type text}, {"unidad", type text}, {"horizonte", Int64.Type}, {"modelo", type text}, {"real", type number}, {"prediccion", type number}, {"residuo", type number}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"origen", "Origen"}, {"periodo", "Periodo"}, {"serie", "Serie"}, {"mineral", "Mineral"}, {"unidad", "Unidad"}, {"horizonte", "Horizonte"}, {"modelo", "Modelo"}, {"real", "Real"}, {"prediccion", "Prediccion"}, {"residuo", "Residuo"}})
+				in
+				    Renamed
+

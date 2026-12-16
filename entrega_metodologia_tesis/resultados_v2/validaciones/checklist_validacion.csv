@@ -1,0 +1,19 @@
+﻿validación,estado
+variables idénticas,PASS
+modelo idéntico,PASS
+hiperparámetros idénticos,PASS
+semilla idéntica,PASS
+series idénticas,PASS
+fechas idénticas,PASS
+ventanas idénticas,PASS
+valores reales idénticos,PASS
+sin duplicados predicciones,PASS
+sin fuga temporal,PASS
+métricas no vacías,PASS
+MAE/RMSE separados por unidad,PASS
+R2 agregado >=10,PASS
+p-valores válidos,PASS
+desfavorable no etiquetado mejora,PASS
+MAPE con cobertura,PASS
+pruebas usan serie,PASS
+sin infinitos,PASS

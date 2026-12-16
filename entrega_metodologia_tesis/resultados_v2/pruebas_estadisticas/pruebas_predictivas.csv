@@ -1,0 +1,21 @@
+﻿indicador,n_pares,normalidad_p,prueba,estadístico,p_unilateral,p_bilateral,media_diferencia_favorable,mediana_diferencia_favorable,IC95_inferior,IC95_superior,tipo_efecto,tamaño_efecto,dirección_observada,p_unilateral_ajustado_holm,decisión_ajustada
+RandomForestRegressor:sMAPE,88,5.821702252449791e-14,sin variación,0.0,1.0,1.0,7.771561172376096e-16,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:WAPE,84,1.2362201732370754e-17,sin variación,0.0,1.0,1.0,1.0150610510858574e-15,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MASE,92,1.4356403283029745e-09,sin variación,0.0,1.0,1.0,4.827056628805028e-18,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:R2,84,4.065942189280437e-14,sin variación,0.0,1.0,1.0,7.930164461608261e-17,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:grs.f,18,4.4168357081843174e-05,sin variación,0.0,1.0,1.0,-1.6067739731321733e-11,-4.547473508864641e-13,0.0,0.0,no aplica,0.0,desfavorable,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:grs.f,18,1.9254702365649915e-07,sin variación,0.0,1.0,1.0,-2.010993840586808e-11,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:kg.f,17,3.7864170219659764e-06,sin variación,0.0,1.0,1.0,3.678103573346401e-13,1.1368683772161603e-13,0.0,0.0,no aplica,0.0,favorable,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:kg.f,17,5.544705410122416e-05,sin variación,0.0,1.0,1.0,-1.1368683772161603e-13,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:tm.f,57,4.0543122121402207e-16,sin variación,0.0,1.0,1.0,5.471802348454315e-13,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:tm.f,57,5.007377974476923e-16,sin variación,0.0,1.0,1.0,5.857614588310019e-13,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:sMAPE,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:WAPE,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MASE,92,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:R2,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:grs.f,18,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:grs.f,18,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:kg.f,17,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:kg.f,17,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:tm.f,57,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:tm.f,57,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora

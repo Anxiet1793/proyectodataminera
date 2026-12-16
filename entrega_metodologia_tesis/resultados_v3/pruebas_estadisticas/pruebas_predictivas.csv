@@ -1,0 +1,21 @@
+﻿indicador,n_pares,normalidad_p,prueba,estadístico,p_unilateral,p_bilateral,media_diferencia_favorable,mediana_diferencia_favorable,IC95_inferior,IC95_superior,tipo_efecto,tamaño_efecto,dirección_observada,p_unilateral_ajustado_holm,decisión_ajustada
+RandomForestRegressor:sMAPE,86,4.3911518653952744e-16,Wilcoxon,1206.0,0.004908431608750915,0.00981686321750183,-0.39623326889607513,0.4860268437090878,,,biserial por rangos,0.322373696872494,favorable,0.0981686321750183,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:WAPE,84,4.26335346134789e-20,Wilcoxon,1272.0,0.011072671596734088,0.022145343193468177,-37.039085241096224,0.4319062677397585,,,biserial por rangos,0.28739495798319326,favorable,0.19467302941065145,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MASE,92,1.332752578518811e-12,Wilcoxon,1406.0,0.010815168300591748,0.021630336601183495,0.05621332982168236,0.019477162726212915,,,biserial por rangos,0.27489481065918653,favorable,0.19467302941065145,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:R2,84,2.1932002677567397e-20,Wilcoxon,1426.0,0.054681813752398584,0.10936362750479717,-19.085237401276817,0.06020790622524852,,,biserial por rangos,0.20112044817927172,favorable,0.8202272062859788,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:grs.f,18,0.00016113493021356973,Wilcoxon,44.0,0.061964612519348684,0.12392922503869737,5008.911599592587,156.02166569316523,,,biserial por rangos,0.4093567251461988,favorable,0.8675045752708815,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:grs.f,18,0.0012080475903090792,Wilcoxon,64.0,0.27701692923221755,0.5540338584644351,3271.877367612099,23.873866131349587,,,biserial por rangos,0.15204678362573099,favorable,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:kg.f,17,0.0011462454363320902,Wilcoxon,27.0,0.0087127685546875,0.017425537109375,370.3716664339981,122.55107540693325,,,biserial por rangos,0.6470588235294118,favorable,0.1655426025390625,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:kg.f,17,0.0114344120023526,Wilcoxon,32.0,0.01739501953125,0.0347900390625,367.66727941366076,100.05538249959409,,,biserial por rangos,0.5816993464052288,favorable,0.2783203125,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:MAE:tm.f,57,1.162086427043988e-15,Wilcoxon,608.0,0.12341466461052758,0.24682932922105516,950.8731471094227,0.7468981915196728,,,biserial por rangos,0.1736237144585602,favorable,1.0,sin evidencia estadística suficiente de mejora
+RandomForestRegressor:RMSE:tm.f,57,5.284408752041731e-16,Wilcoxon,578.0,0.07833105206911338,0.15666210413822676,2730.8051919369186,0.40281950233402597,,,biserial por rangos,0.21355111917725347,favorable,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:sMAPE,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:WAPE,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MASE,92,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:R2,84,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:grs.f,18,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:grs.f,18,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:kg.f,17,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:kg.f,17,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:MAE:tm.f,57,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+naive_ultimo:RMSE:tm.f,57,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora

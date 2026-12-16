@@ -1,0 +1,12 @@
+{
+  "variables": [
+    "year",
+    "month",
+    "quarter",
+    "indice_temporal",
+    "tendencia",
+    "mineral_codigo",
+    "departamento_codigo",
+    "unidad_codigo"
+  ]
+}

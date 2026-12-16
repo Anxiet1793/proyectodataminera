@@ -1,0 +1,22 @@
+{
+  "H1a": "no respaldada",
+  "indicador_referencia": "válidos_pct",
+  "resultado": {
+    "indicador": "válidos_pct",
+    "n_pares": 92,
+    "normalidad_p": 2.6283947356114816e-21,
+    "prueba": "Wilcoxon",
+    "estadístico": 0.0,
+    "p_unilateral": 0.02939086067767943,
+    "p_bilateral": 0.05878172135535886,
+    "media_diferencia_favorable": 0.6572295247724973,
+    "mediana_diferencia_favorable": 0.0,
+    "IC95_inferior": NaN,
+    "IC95_superior": NaN,
+    "tipo_efecto": "biserial por rangos",
+    "tamaño_efecto": 0.08461898083216457,
+    "dirección_observada": "neutra",
+    "p_unilateral_ajustado_holm": 0.23512688542143545,
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  }
+}

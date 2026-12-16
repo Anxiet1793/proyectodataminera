@@ -1,0 +1,22 @@
+﻿variable,sin_pipeline,con_pipeline,clasificación
+departamento_codigo,True,True,compartida
+desviacion_movil_3,False,True,solo pipeline
+indice_temporal,True,True,compartida
+mes_cos,False,True,solo pipeline
+mes_sin,False,True,solo pipeline
+mineral_codigo,True,True,compartida
+month,True,True,compartida
+promedio_movil_12,False,True,solo pipeline
+promedio_movil_3,False,True,solo pipeline
+promedio_movil_6,False,True,solo pipeline
+quarter,True,True,compartida
+rezago_1,False,True,solo pipeline
+rezago_12,False,True,solo pipeline
+rezago_3,False,True,solo pipeline
+rezago_6,False,True,solo pipeline
+semester,False,True,solo pipeline
+tendencia,True,True,compartida
+unidad_codigo,True,True,compartida
+variacion_interanual,False,True,solo pipeline
+variacion_mensual,False,True,solo pipeline
+year,True,True,compartida

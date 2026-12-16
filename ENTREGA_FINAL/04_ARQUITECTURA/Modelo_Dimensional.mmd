@@ -1,0 +1,35 @@
+erDiagram
+    dim_tiempo ||--o{ hecho_produccion : "tiempo_id"
+    dim_serie ||--o{ hecho_produccion : "serie"
+    dim_mineral ||--o{ hecho_produccion : "mineral"
+    dim_geografia ||--o{ hecho_produccion : "geografia"
+    dim_unidad ||--o{ hecho_produccion : "unidad"
+    dim_tiempo {
+        INTEGER tiempo_id PK
+        TEXT periodo UK
+        INTEGER anio
+        INTEGER trimestre
+        INTEGER mes
+    }
+    dim_serie {
+        TEXT serie PK
+        TEXT descripcion
+    }
+    dim_mineral {
+        TEXT mineral PK
+    }
+    dim_geografia {
+        TEXT geografia PK
+        TEXT nivel
+    }
+    dim_unidad {
+        TEXT unidad PK
+    }
+    hecho_produccion {
+        TEXT serie PK, FK
+        INTEGER tiempo_id PK, FK
+        TEXT mineral FK
+        TEXT geografia FK
+        TEXT unidad FK
+        REAL produccion
+    }

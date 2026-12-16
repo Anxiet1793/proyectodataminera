@@ -1,0 +1,9 @@
+{
+  "dataset": {"ruta": "../data/raw/DatosProduccionMinera2001-2025.xlsx", "formato": "xlsx", "hoja": "Mensuales", "separador": ",", "codificacion": "utf-8-sig"},
+  "columnas": {"fecha": "period_date", "anio": "year", "mes": "month", "objetivo": "value", "mineral": "mineral", "departamento": "departamento", "unidad": "unidad", "llave": ["period_date", "series_code"]},
+  "seleccion": {"rango_temporal": ["2001-01-01", "2026-01-01"], "minerales": "TODOS", "departamentos": "TODOS"},
+  "experimento": {"periodos_prueba": 3, "horizonte": 3, "ventanas_backtesting": 3, "semilla": 42, "modelo": "RandomForestRegressor", "hiperparametros": {"n_estimators": 30, "max_depth": 8, "min_samples_leaf": 2, "n_jobs": -1, "random_state": 42}, "minimo_entrenamiento": 24},
+  "estadistica": {"nivel_significancia": 0.05},
+  "reglas": {"faltantes": "excluir del modelado y conservar en auditoria", "duplicados": "conservar primera ocurrencia", "negativos": "descartar", "formatos": "normalizar texto y convertir fecha/produccion", "atipicos": "detectar IQR; no eliminar"},
+  "etapas": {"perfilamiento": true, "calidad": true, "limpieza": true, "caracteristicas": true, "backtesting": true, "estadistica": true, "graficos": true, "documentacion": true}
+}

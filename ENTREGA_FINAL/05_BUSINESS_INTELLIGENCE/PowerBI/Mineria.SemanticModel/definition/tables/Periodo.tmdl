@@ -1,0 +1,36 @@
+table Periodo
+	lineageTag: f1b8874a-99e3-4b84-8f6a-ecc37b97f80e
+
+	column Periodo
+		dataType: dateTime
+		formatString: MMM yyyy
+		lineageTag: ff4286a9-eb28-45c5-89da-e10c8e7af028
+		summarizeBy: none
+		sourceColumn: Periodo
+
+		variation Variation
+			isDefault
+			relationship: 1e7ea7bd-7e8d-4433-9811-1544457b544b
+			defaultHierarchy: LocalDateTable_3dabbc7f-aff0-4dc1-93b5-ba0cf4ccb0fb.'Jerarquía de fechas'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Año
+		dataType: int64
+		lineageTag: b28cd2da-20ae-451c-aa6c-29da5b4ec973
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Periodo = m
+		mode: import
+		source =
+				let
+				    Meses = List.Generate(() => #date(2001, 1, 1), each _ < #date(2031, 1, 1), each Date.AddMonths(_, 1)),
+				    Tabla = Table.FromList(Meses, Splitter.SplitByNothing(), {"Periodo"}),
+				    Fecha = Table.TransformColumnTypes(Tabla, {{"Periodo", type date}}),
+				    Anio = Table.AddColumn(Fecha, "Año", each Date.Year([Periodo]), Int64.Type)
+				in
+				    Anio
+

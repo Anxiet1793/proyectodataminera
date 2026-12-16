@@ -1,0 +1,13 @@
+flowchart LR
+    X["Excel Mensuales"] --> O["Registrar SHA-256 del original"]
+    O --> A["Leer códigos, descripciones y periodos"]
+    A --> L["Despivotar y normalizar el valor"]
+    L --> Q{"¿Ausencia semántica?"}
+    Q -- Sí --> R["Registrar ausencia sin crear hecho"]
+    Q -- No --> V["Validar clave, fecha, valor y dimensiones"]
+    V --> K{"¿Contrato y reconciliación correctos?"}
+    K -- No --> S["Registrar falla y detener ejecución"]
+    K -- Sí --> D["Cargar dimensiones y hechos en SQLite"]
+    D --> F["Verificar integridad y reconciliar la vista"]
+    F --> P["Exportar CSV y evidencias"]
+    R -. Conteo .-> K

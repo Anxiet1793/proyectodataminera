@@ -1,0 +1,9 @@
+{
+  "dataset": {"ruta": "../data/raw/DatosProduccionMinera2001-2025.xlsx", "hoja": "Mensuales"},
+  "columnas": {"fecha": "period_date", "serie": "series_code", "objetivo": "value", "mineral": "mineral", "departamento": "departamento", "unidad": "unidad"},
+  "experimento": {"horizonte": 3, "ventanas_backtesting": 12, "minimo_entrenamiento": 60, "semilla": 42, "modelo_principal": "RandomForestRegressor", "hiperparametros": {"n_estimators": 30, "max_depth": 8, "min_samples_leaf": 2, "n_jobs": -1, "random_state": 42}, "modelo_ingenuo_activo": true},
+  "metricas": {"umbral_cercano_cero_mape": 0.000001, "minimo_observaciones_r2": 10, "metrica_primaria": "sMAPE"},
+  "estadistica": {"alpha": 0.05, "ajuste_multiple": "Holm"},
+  "variables_predictoras": ["year", "month", "quarter", "semester", "indice_temporal", "tendencia", "mes_sin", "mes_cos", "rezago_1", "rezago_3", "rezago_6", "rezago_12", "promedio_movil_3", "promedio_movil_6", "promedio_movil_12", "desviacion_movil_3", "variacion_mensual", "variacion_interanual", "mineral_codigo", "departamento_codigo", "unidad_codigo"],
+  "tratamientos": {"faltantes_sin_pipeline": "exclusión técnica solo si objetivo no es numérico", "faltantes_con_pipeline": "exclusión documentada", "duplicados_sin_pipeline": "no tratar", "duplicados_con_pipeline": "conservar primero", "negativos_sin_pipeline": "conservar si son numéricos", "negativos_con_pipeline": "excluir", "categorias_sin_pipeline": "no corregir", "categorias_con_pipeline": "estandarizar Apurímac a Apurimac"}
+}

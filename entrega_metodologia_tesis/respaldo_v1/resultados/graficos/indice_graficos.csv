@@ -1,0 +1,16 @@
+﻿nombre_del_gráfico,archivo,descripción,variables_utilizadas,interpretación_breve
+Valores faltantes,valores_faltantes.png,Valores faltantes antes y después,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+Duplicados,duplicados_llave.png,Duplicados antes y después,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+Registros válidos (%),registros_validos_pct.png,Registros válidos (%) antes y después,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+Errores de formato,errores_formato.png,Errores de formato antes y después,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+Calidad general (%),calidad_general.png,Complemento de la tasa general de error,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+MAE: antes y después,mae.png,Promedio en pares serie-ventana,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+RMSE: antes y después,rmse.png,Promedio en pares serie-ventana,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+sMAPE: antes y después,smape.png,Promedio en pares serie-ventana,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+R2: antes y después,r2.png,Promedio en pares serie-ventana,Sin pipeline; Con pipeline,Comparación descriptiva; consultar tablas para valores exactos.
+Valores reales frente a predichos,reales_predichos.png,Muestra ordenada de predicciones,fecha; valor_real; valor_predicho,No comparar magnitudes entre unidades distintas.
+Errores por periodo,errores_periodo.png,Error absoluto promedio,fecha; error_absoluto,Las magnitudes dependen de la unidad de cada serie.
+Errores por mineral,errores_mineral.png,Error absoluto promedio,mineral; error_absoluto,Las magnitudes dependen de la unidad de cada serie.
+Errores por departamento,errores_departamento.png,Error absoluto promedio,departamento; error_absoluto,Las magnitudes dependen de la unidad de cada serie.
+Evolución temporal,evolucion_temporal.png,Promedio de valores evaluados,fecha; valor_real,"Resumen descriptivo, condicionado por unidades heterogéneas."
+Diferencias pareadas,diferencias_pareadas.png,Diferencias favorables de MAE,MAE_sin; MAE_con,Valores positivos favorecen la pipeline.

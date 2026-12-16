@@ -1,0 +1,196 @@
+table Produccion
+	lineageTag: bdf75bdd-042a-4748-a92a-64b9be5c6946
+
+	measure 'Mineral activo' = IF(ISFILTERED('Serie'[Mineral]), SELECTEDVALUE('Serie'[Mineral]), "Cobre")
+		lineageTag: 6bd2682d-936f-44f2-9678-67f6c5606e2a
+
+	measure 'Ámbito activo' = IF(ISFILTERED('Serie'[Geografia]), SELECTEDVALUE('Serie'[Geografia]), "Total")
+		lineageTag: f770e3a2-ce4d-40a0-86f4-cae2a553ddc5
+
+	measure 'Producción mensual' =
+			VAR mineral = [Mineral activo]
+			VAR geografia = [Ámbito activo]
+			RETURN
+			    IF(NOT ISBLANK(mineral) && NOT ISBLANK(geografia),
+			        CALCULATE(SUM('Produccion'[Produccion]),
+			            KEEPFILTERS('Serie'[Mineral] = mineral),
+			            KEEPFILTERS('Serie'[Geografia] = geografia)))
+		formatString: #,0.00
+		lineageTag: 4fe95e1b-16e2-4f91-94dc-a69c670e47d8
+
+	measure 'Mes del indicador' =
+			MAXX(FILTER(VALUES('Periodo'[Periodo]), NOT ISBLANK([Producción mensual])),
+			    'Periodo'[Periodo])
+		formatString: MMM yyyy
+		lineageTag: f8122621-619c-435a-af6d-9089b8246e1d
+
+	measure 'Producción último mes' =
+			VAR mes = [Mes del indicador]
+			RETURN IF(NOT ISBLANK(mes),
+			    CALCULATE([Producción mensual], REMOVEFILTERS('Periodo'),
+			        'Periodo'[Periodo] = mes))
+		formatString: #,0.00
+		lineageTag: 86756480-a950-4d5a-8ad0-8212238d6ebd
+
+	measure 'Variación interanual' =
+			VAR mes = [Mes del indicador]
+			VAR previo = EDATE(mes, -12)
+			VAR anual = CALCULATE([Producción mensual], REMOVEFILTERS('Periodo'),
+			    'Periodo'[Periodo] = previo)
+			RETURN IF(NOT ISBLANK(mes), DIVIDE([Producción último mes] - anual, anual))
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3a9048ed-e501-486a-aaf2-ea717ddd29a8
+
+	measure 'Unidad y ámbito' =
+			VAR mineral = [Mineral activo]
+			VAR geografia = [Ámbito activo]
+			VAR unidad = CALCULATE(SELECTEDVALUE('Serie'[Unidad]),
+			    KEEPFILTERS('Serie'[Mineral] = mineral),
+			    KEEPFILTERS('Serie'[Geografia] = geografia))
+			RETURN IF(NOT ISBLANK(unidad),
+			    mineral & " · " & IF(geografia = "Total", "Nacional", geografia) & " · " & unidad)
+		lineageTag: 17b973f4-6522-4b72-ba4a-b66aa32bef48
+
+	measure 'Producción departamental' =
+			VAR mineral = [Mineral activo]
+			VAR mes = CALCULATE(MAX('Produccion'[Periodo]), REMOVEFILTERS('Serie'[Geografia]),
+			    'Serie'[Geografia] = "Total", 'Serie'[Mineral] = mineral)
+			RETURN IF(NOT ISBLANK(mineral) && NOT ISBLANK(mes),
+			    CALCULATE(SUM('Produccion'[Produccion]), REMOVEFILTERS('Periodo'),
+			        'Periodo'[Periodo] = mes, KEEPFILTERS('Serie'[Mineral] = mineral),
+			        KEEPFILTERS('Serie'[Geografia] <> "Total")))
+		formatString: #,0.00
+		lineageTag: 98f24364-8f78-4394-9d8d-087e09a65004
+
+	measure 'Real reciente' =
+			VAR ultimo = CALCULATE([Mes del indicador], REMOVEFILTERS('Periodo'))
+			RETURN IF(MAX('Periodo'[Periodo]) >= EDATE(ultimo, -17), [Producción mensual])
+		formatString: #,0.00
+		lineageTag: 0e27747f-35a1-485f-ab79-5f94a9a86a0c
+
+	measure Pronóstico =
+			VAR mineral = [Mineral activo]
+			RETURN IF(NOT ISBLANK(mineral),
+			    CALCULATE(SUM('Pronostico'[Prediccion]),
+			        KEEPFILTERS('Serie'[Mineral] = mineral),
+			        KEEPFILTERS('Serie'[Geografia] = "Total")))
+		formatString: #,0.00
+		lineageTag: 16d7e67a-a1e5-4062-accf-b975ccf0c366
+
+	measure 'Modelo de pronóstico' =
+			VAR mineral = [Mineral activo]
+			RETURN IF(NOT ISBLANK(mineral),
+			    CALCULATE(SELECTEDVALUE('Pronostico'[Modelo]), REMOVEFILTERS('Periodo'),
+			        KEEPFILTERS('Serie'[Mineral] = mineral),
+			        KEEPFILTERS('Serie'[Geografia] = "Total")))
+		lineageTag: b6a6cbb0-4d6e-4e67-b06d-4656a083c212
+
+	measure 'Límite inferior' =
+			VAR mineral = [Mineral activo]
+			RETURN CALCULATE(SUM('Pronostico'[Limite_Inferior]),
+			    KEEPFILTERS('Serie'[Mineral] = mineral), KEEPFILTERS('Serie'[Geografia] = "Total"))
+		formatString: #,0.00
+		lineageTag: 2090d172-78a8-4b5c-a0af-977de11eca5c
+
+	measure 'Límite superior' =
+			VAR mineral = [Mineral activo]
+			RETURN CALCULATE(SUM('Pronostico'[Limite_Superior]),
+			    KEEPFILTERS('Serie'[Mineral] = mineral), KEEPFILTERS('Serie'[Geografia] = "Total"))
+		formatString: #,0.00
+		lineageTag: 4e58c2c7-1874-4c2e-b4ed-c24076c95541
+
+	measure 'Real holdout' =
+			VAR mineral = [Mineral activo]
+			VAR modelo = [Modelo de pronóstico]
+			VAR horizonte = SELECTEDVALUE('Evaluacion'[Horizonte], 1)
+			RETURN CALCULATE(AVERAGE('Evaluacion'[Real]),
+			    KEEPFILTERS('Serie'[Mineral] = mineral), 'Evaluacion'[Modelo] = modelo,
+			    KEEPFILTERS('Evaluacion'[Horizonte] = horizonte))
+		formatString: #,0.00
+		lineageTag: bdbaf387-7c5f-4e0d-80d1-43da12d70138
+
+	measure 'Predicción holdout' =
+			VAR mineral = [Mineral activo]
+			VAR modelo = [Modelo de pronóstico]
+			VAR horizonte = SELECTEDVALUE('Evaluacion'[Horizonte], 1)
+			RETURN CALCULATE(AVERAGE('Evaluacion'[Prediccion]),
+			    KEEPFILTERS('Serie'[Mineral] = mineral), 'Evaluacion'[Modelo] = modelo,
+			    KEEPFILTERS('Evaluacion'[Horizonte] = horizonte))
+		formatString: #,0.00
+		lineageTag: 0c9416eb-6dc3-4380-bcb1-9f7189d27ffe
+
+	measure 'MAE holdout' =
+			VAR mineral = [Mineral activo]
+			VAR modelo = [Modelo de pronóstico]
+			VAR horizonte = SELECTEDVALUE('Evaluacion'[Horizonte], 1)
+			RETURN CALCULATE(AVERAGEX('Evaluacion', ABS('Evaluacion'[Residuo])),
+			    KEEPFILTERS('Serie'[Mineral] = mineral), 'Evaluacion'[Modelo] = modelo,
+			    KEEPFILTERS('Evaluacion'[Horizonte] = horizonte))
+		formatString: #,0.00
+		lineageTag: 01139b7e-7606-4195-9edb-03f54e94182f
+
+	column Periodo
+		dataType: dateTime
+		isHidden
+		formatString: MMM yyyy
+		lineageTag: 79814b63-52f5-46aa-8965-7a2c2c5deda6
+		summarizeBy: none
+		sourceColumn: Periodo
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Serie
+		dataType: string
+		isHidden
+		lineageTag: af828e68-fbf1-4bbf-8424-0b5746462c38
+		summarizeBy: none
+		sourceColumn: Serie
+
+	column Mineral
+		dataType: string
+		isHidden
+		lineageTag: 08cb435a-9524-4179-8c5d-97b86eb1610d
+		summarizeBy: none
+		sourceColumn: Mineral
+
+	column Geografia
+		dataType: string
+		isHidden
+		lineageTag: 5ab3e88f-8fd3-493c-b5bc-85b05f049492
+		summarizeBy: none
+		sourceColumn: Geografia
+
+	column Unidad
+		dataType: string
+		isHidden
+		lineageTag: 1d55cce4-1011-4cb7-afa6-59e79af69464
+		summarizeBy: none
+		sourceColumn: Unidad
+
+	column Nivel
+		dataType: string
+		isHidden
+		lineageTag: d3d53a1a-e05f-45c6-b091-e25dba4276f9
+		summarizeBy: none
+		sourceColumn: Nivel
+
+	column Produccion
+		dataType: double
+		isHidden
+		lineageTag: 3156a6f2-18fd-47cf-8d7c-c58dab5108d2
+		summarizeBy: none
+		sourceColumn: Produccion
+
+	partition Produccion = m
+		mode: import
+		source =
+				let
+				    Raw = Csv.Document(File.Contents(DataDirectory & "/03_DATOS/produccion_mensual.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Header = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Header, {{"periodo", type date}, {"serie", type text}, {"mineral", type text}, {"geografia", type text}, {"unidad", type text}, {"nivel", type text}, {"produccion", type number}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"periodo", "Periodo"}, {"serie", "Serie"}, {"mineral", "Mineral"}, {"geografia", "Geografia"}, {"unidad", "Unidad"}, {"nivel", "Nivel"}, {"produccion", "Produccion"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

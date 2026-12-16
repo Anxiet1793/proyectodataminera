@@ -1,0 +1,17 @@
+{
+  "tablas": {
+    "dim_tiempo": 301,
+    "dim_serie": 92,
+    "dim_mineral": 9,
+    "dim_geografia": 20,
+    "dim_unidad": 3,
+    "hecho_produccion": 27510
+  },
+  "integridad_sqlite": "ok",
+  "referencias_huerfanas": 0,
+  "observaciones_reconciliadas": 27510,
+  "plan_consulta_mineral_periodo": [
+    "SEARCH hecho_produccion USING INDEX produccion_mineral_tiempo (mineral=? AND tiempo_id>? AND tiempo_id<?)"
+  ],
+  "version_sqlite": "3.45.3"
+}

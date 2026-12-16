@@ -1,0 +1,17 @@
+﻿columna,descripción,tipo_original,tipo_final,ejemplo,valores_permitidos,porcentaje_nulos,regla_validación,transformación_aplicada
+period_raw,Variable de trazabilidad o transformación,object,object,Ene01,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+series_code,Código de serie,object,object,RD12951DM,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+value_raw,Variable de trazabilidad o transformación,object,object,46603.179994,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+series_description,Variable de trazabilidad o transformación,object,object,Producción de productos mineros según departamentos - Cobre - Total (tm.f),dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+mineral,Mineral,object,object,Cobre,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+departamento,Departamento o Total,object,object,Total,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+unidad,Unidad de medida,object,object,tm.f,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+period_date,Fecha mensual,datetime64[ns],datetime64[ns],2001-01-01 00:00:00,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+year,Año,int32,int32,2001,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+month,Mes,int32,int32,1,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+value,Producción minera,float64,float64,46603.179994,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+source_dataset,Variable de trazabilidad o transformación,object,object,DatosProduccionMinera2001-2025.xlsx,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+record_id,Variable de trazabilidad o transformación,object,object,R000001,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+period_yyyymm,Variable de trazabilidad o transformación,no existe,object,200101,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+quarter,Variable de trazabilidad o transformación,no existe,int32,1,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación
+semester,Variable de trazabilidad o transformación,no existe,int32,1,dominio observado/documentado,0.0,según matriz_validacion,normalización/conversión o derivación

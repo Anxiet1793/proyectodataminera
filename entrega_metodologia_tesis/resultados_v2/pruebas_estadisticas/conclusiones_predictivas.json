@@ -1,0 +1,142 @@
+[
+  {
+    "indicador": "RandomForestRegressor:sMAPE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:WAPE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:MASE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:R2",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:MAE:grs.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "desfavorable",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:RMSE:grs.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:MAE:kg.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "favorable",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:RMSE:kg.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:MAE:tm.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "RandomForestRegressor:RMSE:tm.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:sMAPE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:WAPE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:MASE",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:R2",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:MAE:grs.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:RMSE:grs.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:MAE:kg.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:RMSE:kg.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:MAE:tm.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  },
+  {
+    "indicador": "naive_ultimo:RMSE:tm.f",
+    "p_unilateral": 1.0,
+    "p_unilateral_ajustado_holm": 1.0,
+    "dirección_observada": "neutra",
+    "decisión_ajustada": "sin evidencia estadística suficiente de mejora"
+  }
+]

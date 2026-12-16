@@ -1,0 +1,21 @@
+﻿indicador,tipo_efecto,tamaño_efecto
+RandomForestRegressor:sMAPE,biserial por rangos,0.322373696872494
+RandomForestRegressor:WAPE,biserial por rangos,0.28739495798319326
+RandomForestRegressor:MASE,biserial por rangos,0.27489481065918653
+RandomForestRegressor:R2,biserial por rangos,0.20112044817927172
+RandomForestRegressor:MAE:grs.f,biserial por rangos,0.4093567251461988
+RandomForestRegressor:RMSE:grs.f,biserial por rangos,0.15204678362573099
+RandomForestRegressor:MAE:kg.f,biserial por rangos,0.6470588235294118
+RandomForestRegressor:RMSE:kg.f,biserial por rangos,0.5816993464052288
+RandomForestRegressor:MAE:tm.f,biserial por rangos,0.1736237144585602
+RandomForestRegressor:RMSE:tm.f,biserial por rangos,0.21355111917725347
+naive_ultimo:sMAPE,no aplica,0.0
+naive_ultimo:WAPE,no aplica,0.0
+naive_ultimo:MASE,no aplica,0.0
+naive_ultimo:R2,no aplica,0.0
+naive_ultimo:MAE:grs.f,no aplica,0.0
+naive_ultimo:RMSE:grs.f,no aplica,0.0
+naive_ultimo:MAE:kg.f,no aplica,0.0
+naive_ultimo:RMSE:kg.f,no aplica,0.0
+naive_ultimo:MAE:tm.f,no aplica,0.0
+naive_ultimo:RMSE:tm.f,no aplica,0.0

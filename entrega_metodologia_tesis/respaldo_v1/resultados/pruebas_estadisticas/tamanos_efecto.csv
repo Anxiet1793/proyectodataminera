@@ -1,0 +1,6 @@
+﻿indicador,tipo_tamaño_efecto,valor
+MAE,biserial por rangos,0.1704075759953958
+RMSE,biserial por rangos,0.19269607073719458
+MAPE,biserial por rangos,0.1968001011825713
+sMAPE,biserial por rangos,0.16755201416555998
+R2,biserial por rangos,0.20700570292471093

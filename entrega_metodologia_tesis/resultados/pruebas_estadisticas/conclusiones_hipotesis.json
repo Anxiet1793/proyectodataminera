@@ -1,0 +1,27 @@
+{
+  "MAE": {
+    "p_valor": 0.01421610041564884,
+    "decision": "rechazar H0",
+    "conclusion": "evidencia de mejora"
+  },
+  "RMSE": {
+    "p_valor": 0.005485709506325398,
+    "decision": "rechazar H0",
+    "conclusion": "evidencia de mejora"
+  },
+  "MAPE": {
+    "p_valor": 0.006874500713184876,
+    "decision": "rechazar H0",
+    "conclusion": "sin evidencia suficiente de mejora"
+  },
+  "sMAPE": {
+    "p_valor": 0.021392644051948878,
+    "decision": "rechazar H0",
+    "conclusion": "evidencia de mejora"
+  },
+  "R2": {
+    "p_valor": 0.0026967833324992533,
+    "decision": "rechazar H0",
+    "conclusion": "sin evidencia suficiente de mejora"
+  }
+}

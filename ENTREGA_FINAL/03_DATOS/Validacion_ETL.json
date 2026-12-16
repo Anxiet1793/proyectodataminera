@@ -1,0 +1,85 @@
+{
+  "phase": "Fase 3 - Validacion de esquema y calidad",
+  "input_dataset": "mineria_mensual_long_clean_base.csv",
+  "rows": 27510,
+  "columns": [
+    "source_dataset",
+    "period_raw",
+    "period_date",
+    "year",
+    "month",
+    "series_code",
+    "series_description",
+    "mineral",
+    "departamento",
+    "unidad",
+    "value",
+    "is_missing",
+    "is_invalid_numeric",
+    "value_raw"
+  ],
+  "overall_status": "PASS",
+  "rules": [
+    {
+      "rule_id": "R01",
+      "description": "Columns match expected schema",
+      "status": "PASS",
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "rule_id": "R02",
+      "description": "Dataset has at least one row",
+      "status": "PASS",
+      "detail": "rows=27510"
+    },
+    {
+      "rule_id": "R03",
+      "description": "Mandatory columns have no nulls",
+      "status": "PASS",
+      "detail": "{\"source_dataset\": 0, \"period_raw\": 0, \"period_date\": 0, \"year\": 0, \"month\": 0, \"series_code\": 0, \"series_description\": 0, \"mineral\": 0, \"departamento\": 0, \"unidad\": 0, \"value\": 0}"
+    },
+    {
+      "rule_id": "R04",
+      "description": "period_date is valid datetime",
+      "status": "PASS",
+      "detail": "invalid_period_date=0"
+    },
+    {
+      "rule_id": "R05",
+      "description": "year/month are consistent with period_date",
+      "status": "PASS",
+      "detail": "inconsistent_rows=0"
+    },
+    {
+      "rule_id": "R06",
+      "description": "month value is between 1 and 12",
+      "status": "PASS",
+      "detail": "invalid_month_rows=0"
+    },
+    {
+      "rule_id": "R07",
+      "description": "value is numeric and non-negative",
+      "status": "PASS",
+      "detail": "nan_values=0 negative_values=0"
+    },
+    {
+      "rule_id": "R08",
+      "description": "Primary key (period_date, series_code) is unique",
+      "status": "PASS",
+      "detail": "duplicate_keys=0"
+    },
+    {
+      "rule_id": "R09",
+      "description": "unidad belongs to allowed domain",
+      "status": "PASS",
+      "detail": "invalid_units=[]"
+    },
+    {
+      "rule_id": "R10",
+      "description": "Base dataset has no rows flagged as missing or invalid numeric",
+      "status": "PASS",
+      "detail": "is_missing_true=0 is_invalid_numeric_true=0"
+    }
+  ],
+  "failures_output": "Validacion_Fallas.csv"
+}

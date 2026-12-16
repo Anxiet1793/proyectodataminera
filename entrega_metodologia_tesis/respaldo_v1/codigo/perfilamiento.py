@@ -1,0 +1,11 @@
+from __future__ import annotations
+import numpy as np, pandas as pd
+from .utilidades import sha256
+def perfilar(d,path,raw):
+    q1=d.value.quantile(.25); q3=d.value.quantile(.75); iqr=q3-q1
+    gaps=[]
+    for sid,g in d[d.period_date.notna()].groupby("series_code"):
+        exp=pd.date_range(g.period_date.min(),g.period_date.max(),freq="MS"); falt=exp.difference(pd.DatetimeIndex(g.period_date.dropna().unique()))
+        if len(falt): gaps.append({"serie":sid,"meses_faltantes":len(falt)})
+    return {"archivo":path.name,"ruta":str(path),"formato":path.suffix.lower(),"tamano_bytes":path.stat().st_size,"sha256":sha256(path),"hoja_mensuales_filas_matriz":raw.shape[0],"hoja_mensuales_columnas_matriz":raw.shape[1],"registros_formato_largo":len(d),"columnas_formato_largo":list(d.columns),"tipos_datos":{c:str(t) for c,t in d.dtypes.items()},"fecha_minima":d.period_date.min(),"fecha_maxima":d.period_date.max(),"cantidad_periodos":d.period_date.nunique(),"cantidad_anios":d.year.nunique(),"cantidad_meses_calendario":d.month.nunique(),"cantidad_minerales":d.mineral.nunique(),"minerales":sorted(d.mineral.dropna().unique()),"cantidad_departamentos":d.departamento.nunique(),"departamentos":sorted(d.departamento.dropna().unique()),"unidades":sorted(d.unidad.dropna().unique()),"estadisticas_produccion":d.value.describe().to_dict(),"nulos_por_columna":d.isna().sum().to_dict(),"porcentaje_nulos_por_columna":(d.isna().mean()*100).to_dict(),"filas_duplicadas_completas":int(d.duplicated().sum()),"duplicados_llave_logica":int(d.duplicated(["period_date","series_code"]).sum()),"fechas_invalidas":int(d.period_date.isna().sum()),"producciones_no_numericas_o_faltantes":int(d.value.isna().sum()),"valores_negativos":int((d.value<0).sum()),"valores_cero":int((d.value==0).sum()),"atipicos_iqr_global":int(((d.value<q1-1.5*iqr)|(d.value>q3+1.5*iqr)).sum()),"categorias_variantes_detectadas":["Apurimac","Apurímac"] if set(["Apurimac","Apurímac"]).issubset(set(d.departamento)) else [],"series_con_meses_faltantes":len(gaps),"series_con_menos_24_registros":int((d.groupby('series_code').size()<24).sum()),"frecuencia_temporal":"mensual (inicio de mes)","posibles_discontinuidades":gaps}
+def tabla_perfil(p): return pd.DataFrame([{"indicador":k,"valor":str(v)} for k,v in p.items() if not isinstance(v,(dict,list))])

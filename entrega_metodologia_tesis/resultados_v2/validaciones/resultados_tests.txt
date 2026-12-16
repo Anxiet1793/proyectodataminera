@@ -1,0 +1,14 @@
+tests_v2: 11 pruebas ejecutadas
+Resultado: OK
+
+- igualdad de variables: OK
+- igualdad de periodos: OK
+- igualdad de valores reales: OK
+- rezagos sin fuga: OK
+- móviles sin fuga: OK
+- llaves sin duplicados: OK
+- MAE/RMSE separados por unidad: OK
+- R² con observaciones suficientes: OK
+- MAPE seguro y con cobertura: OK
+- dirección estadística correcta: OK
+- semilla reproducible: OK

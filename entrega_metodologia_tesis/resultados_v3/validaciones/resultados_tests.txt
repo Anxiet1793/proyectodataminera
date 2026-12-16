@@ -1,0 +1,13 @@
+test_checklist (test_diseno_v3.TestV3.test_checklist) ... ok
+test_fuga (test_diseno_v3.TestV3.test_fuga) ... ok
+test_mape (test_diseno_v3.TestV3.test_mape) ... ok
+test_no_duplicados (test_diseno_v3.TestV3.test_no_duplicados) ... ok
+test_pareamiento (test_diseno_v3.TestV3.test_pareamiento) ... ok
+test_r2_agregado (test_diseno_v3.TestV3.test_r2_agregado) ... ok
+test_unidades (test_diseno_v3.TestV3.test_unidades) ... ok
+test_variables_intencionalmente_diferentes (test_diseno_v3.TestV3.test_variables_intencionalmente_diferentes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.044s
+
+OK

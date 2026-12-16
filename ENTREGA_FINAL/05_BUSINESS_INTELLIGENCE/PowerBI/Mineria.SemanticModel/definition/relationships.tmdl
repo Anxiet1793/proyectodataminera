@@ -1,0 +1,29 @@
+relationship Produccion_Periodo
+	fromColumn: Produccion.Periodo
+	toColumn: Periodo.Periodo
+
+relationship Produccion_Serie
+	fromColumn: Produccion.Serie
+	toColumn: Serie.Serie
+
+relationship Pronostico_Periodo
+	fromColumn: Pronostico.Periodo
+	toColumn: Periodo.Periodo
+
+relationship Pronostico_Serie
+	fromColumn: Pronostico.Serie
+	toColumn: Serie.Serie
+
+relationship Evaluacion_Periodo
+	fromColumn: Evaluacion.Periodo
+	toColumn: Periodo.Periodo
+
+relationship Evaluacion_Serie
+	fromColumn: Evaluacion.Serie
+	toColumn: Serie.Serie
+
+relationship 1e7ea7bd-7e8d-4433-9811-1544457b544b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Periodo.Periodo
+	toColumn: LocalDateTable_3dabbc7f-aff0-4dc1-93b5-ba0cf4ccb0fb.Date
+

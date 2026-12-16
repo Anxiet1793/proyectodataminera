@@ -1,0 +1,6 @@
+﻿indicador,n,media_diferencia_favorable,mediana_diferencia_favorable,desviación_estándar,prueba,estadístico,p_valor,IC95_inferior,IC95_superior,decisión_H0,interpretación
+MAE,276,3504.9146166137484,6.432949961396439,33176.35097605727,Wilcoxon,13652.0,0.01421610041564884,,,rechazar H0,evidencia de mejora
+RMSE,276,4410.240008779951,6.803664126923309,32390.878337653216,Wilcoxon,13264.0,0.005485709506325398,,,rechazar H0,evidencia de mejora
+MAPE,251,-56.44665700091227,0.6575482977204072,581.9278139852905,Wilcoxon,12701.0,0.006874500713184876,,,rechazar H0,sin evidencia suficiente de mejora
+sMAPE,251,0.5508070151091767,0.619295002365253,10.851697169936706,Wilcoxon,13054.0,0.021392644051948878,,,rechazar H0,evidencia de mejora
+R2,276,-1413.6021256706406,0.08023961616979969,20127.02301493045,Wilcoxon,12676.0,0.0026967833324992533,,,rechazar H0,sin evidencia suficiente de mejora

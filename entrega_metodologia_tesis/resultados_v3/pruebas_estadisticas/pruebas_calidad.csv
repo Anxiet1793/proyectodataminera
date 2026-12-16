@@ -1,0 +1,9 @@
+﻿indicador,n_pares,normalidad_p,prueba,estadístico,p_unilateral,p_bilateral,media_diferencia_favorable,mediana_diferencia_favorable,IC95_inferior,IC95_superior,tipo_efecto,tamaño_efecto,dirección_observada,p_unilateral_ajustado_holm,decisión_ajustada
+faltantes_pct,92,2.6283947356114816e-21,Wilcoxon,0.0,0.02939086067767943,0.05878172135535886,0.6572295247724975,0.0,,,biserial por rangos,0.08461898083216457,neutra,0.23512688542143545,sin evidencia estadística suficiente de mejora
+completos_pct,92,2.6283947356114816e-21,Wilcoxon,0.0,0.02939086067767943,0.05878172135535886,0.6572295247724973,0.0,,,biserial por rangos,0.08461898083216457,neutra,0.23512688542143545,sin evidencia estadística suficiente de mejora
+válidos_pct,92,2.6283947356114816e-21,Wilcoxon,0.0,0.02939086067767943,0.05878172135535886,0.6572295247724973,0.0,,,biserial por rangos,0.08461898083216457,neutra,0.23512688542143545,sin evidencia estadística suficiente de mejora
+duplicados_pct,92,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+errores_formato_pct,92,2.6283947356114816e-21,Wilcoxon,0.0,0.02939086067767943,0.05878172135535886,0.6572295247724975,0.0,,,biserial por rangos,0.08461898083216457,neutra,0.23512688542143545,sin evidencia estadística suficiente de mejora
+clasificación_incompleta_pct,92,,sin variación,0.0,1.0,1.0,0.0,0.0,0.0,0.0,no aplica,0.0,neutra,1.0,sin evidencia estadística suficiente de mejora
+tasa_error_pct,92,2.6283947356114816e-21,Wilcoxon,0.0,0.02939086067767943,0.05878172135535886,0.6572295247724975,0.0,,,biserial por rangos,0.08461898083216457,neutra,0.23512688542143545,sin evidencia estadística suficiente de mejora
+periodos_faltantes,92,2.161027209173896e-20,Wilcoxon,0.0,0.9583677416682248,0.0832645166635504,-0.03260869565217391,0.0,,,biserial por rangos,-0.0638148667601683,neutra,1.0,sin evidencia estadística suficiente de mejora

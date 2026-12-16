@@ -42,3 +42,13 @@ reports/**
 # OS and editor noise
 .DS_Store
 Thumbs.db
+
+# Local configuration and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Power BI state
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

@@ -1,0 +1,7 @@
+﻿modelo,métrica,con_pipeline,sin_pipeline,diferencia_con_menos_sin,dirección
+RandomForestRegressor,MASE,1.143755062589018,1.1468840355705523,-0.0031289729815342504,favorable
+RandomForestRegressor,WAPE,14.241178266276293,15.177924596613781,-0.9367463303374883,favorable
+RandomForestRegressor,sMAPE,16.395426005865524,16.727090463340247,-0.33166445747472295,favorable
+naive_ultimo,MASE,1.2072519233849612,1.2072519233849612,0.0,desfavorable
+naive_ultimo,WAPE,16.386660123272605,16.386660123272605,0.0,desfavorable
+naive_ultimo,sMAPE,16.805853106183513,16.805853106183513,0.0,desfavorable

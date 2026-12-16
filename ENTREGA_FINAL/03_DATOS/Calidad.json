@@ -1,0 +1,33 @@
+{
+  "fuente": "DatosProduccionMinera2001-2025.xlsx",
+  "hoja": "Mensuales",
+  "sha256": "faf1ad13af44aa8e11eb4c2e9979d863f946cc0ca5dd5b955592a627e8ae1a99",
+  "celdas_potenciales": 27692,
+  "ausentes_semanticos": 182,
+  "invalidas": 0,
+  "duplicados": 0,
+  "observaciones": 27510,
+  "ceros_observados": 3629,
+  "primer_mes": "2001-01",
+  "ultimo_mes": "2026-01",
+  "meses": 301,
+  "series": 92,
+  "series_nacionales": 9,
+  "geografias_departamentales": 19,
+  "unidades": [
+    "grs.f",
+    "kg.f",
+    "tm.f"
+  ],
+  "minerales": [
+    "Cobre",
+    "Estaño",
+    "Hierro",
+    "Molibdeno",
+    "Oro",
+    "Plata",
+    "Plomo",
+    "Tungsteno",
+    "Zinc"
+  ]
+}
